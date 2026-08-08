@@ -1,0 +1,22 @@
+Shivanshu Tiwari
+Senior Software Engineer | Agentic AI Developer
+you@example.com | linkedin.com/in/your-profile
+
+SUMMARY
+Engineer specializing in agentic AI systems, RAG pipelines, and production-grade APIs.
+
+EXPERIENCE
+Software Engineer — Example Corp (2022–Present)
+- Built autonomous resume customization agents with tool use, retrieval, and LaTeX output.
+- Implemented pgvector RAG over resume corpora; improved match relevance by 28%.
+- Integrated MCP connectors for email, calendar, and job portal submission workflows.
+
+Backend Developer — Startup Labs (2020–2022)
+- Shipped FastAPI services with PostgreSQL, Redis, and Docker-based deployments.
+- Reduced p95 API latency from 420ms to 180ms through query tuning and caching.
+
+SKILLS
+Python, FastAPI, TypeScript, React, OpenAI, RAG, pgvector, LaTeX, Docker, MCP
+
+EDUCATION
+B.Tech Computer Science
